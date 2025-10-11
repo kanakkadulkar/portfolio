@@ -11,7 +11,7 @@ export function Hero() {
         <div className="text-center space-y-6">
           <h1 className="text-balance text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-extrabold tracking-tight">
             <span className="bg-clip-text text-transparent bg-gradient-to-br from-purple-500 to-purple-900">
-              Your Name
+              Kanak Kadulkar
             </span>
           </h1>
           <p className="text-lg md:text-xl text-gray-300">Computer Science Student &amp; AI Enthusiast</p>
@@ -31,9 +31,14 @@ export function Hero() {
               variant="outline"
               className="border-purple-400/40 text-purple-200 hover:text-white hover:bg-purple-700/25 transition-transform duration-300 hover:scale-105 bg-transparent"
             >
-              <a href="/resume.pdf" download>
-                Download Resume
-              </a>
+              <a 
+  href="/KanakSept25.pdf" 
+  download="YourName_Resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Download Resume
+</a>
             </Button>
             {/* Neon green accent CTA */}
             <Button

@@ -3,12 +3,12 @@
  * Following icon guideline (no emojis), we use simple monogram icon circles.
  */
 const achievements = [
-  { icon: "Z", title: "ZennitUI Frontend Clash 2025", desc: "Participant" },
-  { icon: "T", title: "TOEFL Preparation", desc: "Target: 30/30 Reading" },
-  { icon: "M", title: "MS Applications", desc: "Top US universities" },
+  { icon: "1", title: "Technograd 2.0 ", desc: "Winnner" },
+  { icon: "T", title: "Hackniche Hackathon", desc: "Finalist" },
+  { icon: "M", title: "Logica(National level project competition)", desc: " Finalist" },
 ]
 
-const certs = ["Computer Vision", "Full Stack Development", "ML", "Cloud Computing"]
+const certs = ["AI", "Full Stack Development", "ML", "Cloud Computing"]
 
 export function Achievements() {
   return (

@@ -18,18 +18,18 @@ const projects: Project[] = [
     imgAlt: "OpenLense project preview",
   },
   {
-    title: "Time Series Visualizer",
-    description: "Real-time data visualization system.",
-    tech: ["Python", "Streamlit", "Data Viz"],
+    title: "Dyslexia Aid",
+    description: "A comprehensive dyslexia detection system using eye movement tracking, handwriting analysis, and speech-to-text processing. [cite: 28]",
+    tech: ["YOLO", "Whisper", "OCR", "Computer Vision"],
     href: "#",
-    imgAlt: "Time series visualizer preview",
+    imgAlt: "DyslexiaAid project preview",
   },
   {
     title: "Water Level Monitor",
     description: "IoT project with ultrasonic sensors.",
     tech: ["IoT", "Python", "Hardware"],
     href: "#",
-    imgAlt: "Water level monitor preview",
+    imgAlt: "Water level monitor preview with realtime alert mechanism",
   },
 ]
 

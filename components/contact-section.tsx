@@ -20,11 +20,11 @@ export function ContactSection() {
           </p>
           <div className="space-y-1">
             <a href="mailto:you@example.com" className="text-purple-400 hover:text-purple-300">
-              you@example.com
+              kanakkadulkar@gmail.com
             </a>
             <div>
               <a href="tel:+11234567890" className="text-purple-400 hover:text-purple-300">
-                +1 (123) 456-7890
+                +91 8530126999
               </a>
             </div>
           </div>
@@ -41,9 +41,8 @@ export function ContactSection() {
             <h3 className="text-purple-400 font-semibold">Follow Me</h3>
             <div className="mt-2 flex flex-wrap gap-3">
               {[
-                { href: "https://github.com/", label: "GitHub" },
-                { href: "https://www.linkedin.com/", label: "LinkedIn" },
-                { href: "https://twitter.com/", label: "Twitter" },
+                { href: "https://github.com/kanakkadulkar", label: "GitHub" },
+                { href: "https://www.linkedin.com/in/kanak-kadulkar-47b373289?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app", label: "LinkedIn" },
               ].map((s) => (
                 <Link
                   key={s.label}

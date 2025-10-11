@@ -34,7 +34,7 @@ export function Navbar() {
     >
       <nav className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between" aria-label="Primary">
         <Link href="#home" className="font-semibold text-xl text-purple-300 hover:text-lime-400 transition-colors">
-          {"<Your Name/>"}
+          {"<Kanak/>"}
         </Link>
 
         <div className="hidden md:flex items-center gap-6">

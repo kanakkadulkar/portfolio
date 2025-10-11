@@ -15,7 +15,7 @@ export function About() {
         <div className="grid gap-8 md:grid-cols-2 items-start">
           <article className="rounded-xl border border-purple-500/30 bg-gradient-to-b from-purple-950/40 to-black p-6">
             <p className="text-gray-300 leading-relaxed">
-              I’m a Computer Science student passionate about AI, Computer Vision, and building useful products. I enjoy
+              I’m a Computer Science student passionate about AI,Machine Learning, and building useful products. I enjoy
               turning ideas into impactful projects—spanning full‑stack apps, model prototyping, and polished
               interfaces.
             </p>
@@ -42,12 +42,12 @@ export function About() {
               <h3 className="text-2xl font-semibold text-purple-300">Quick Facts</h3>
               <dl className="mt-4 space-y-3">
                 <div className="flex items-center justify-between">
-                  <dt className="text-gray-400">Location</dt>
-                  <dd className="text-gray-200">Your City, Country</dd>
+                  <dt className="text-gray-400">Mumbai</dt>
+                  <dd className="text-gray-200">Mumbai, India</dd>
                 </div>
                 <div className="flex items-center justify-between">
                   <dt className="text-gray-400">Interests</dt>
-                  <dd className="text-gray-200">AI/ML, CV, Full‑Stack</dd>
+                  <dd className="text-gray-200">AI/ML, Full‑Stack</dd>
                 </div>
                 <div className="flex items-center justify-between">
                   <dt className="text-gray-400">Currently</dt>
