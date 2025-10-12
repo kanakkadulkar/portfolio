@@ -16,18 +16,22 @@ declare global {
 
 export function SplineScene() {
   useEffect(() => {
-    // Load the Spline Web Component on the client
-    import("@splinetool/runtime").catch((err) => {
-      console.log("[v0] Failed to load @splinetool/runtime:", err)
-    })
+    import("@splinetool/runtime")
+      .then(() => {
+        console.log("[v0] Spline web component loaded")
+      })
+      .catch((err) => {
+        console.log("[v0] Failed to load @splinetool/runtime:", err)
+      })
   }, [])
 
   return (
-    <div
-      aria-hidden="true"
-      className="absolute inset-0 -z-10 pointer-events-none [mask-image:linear-gradient(to_bottom,rgba(0,0,0,0.6),black_60%,rgba(0,0,0,0.9))]"
-    >
-      <spline-viewer url="https://prod.spline.design/iB9cu5ew2h518nBb/scene.splinecode" class="w-full h-full block" />
+    <div aria-hidden="true" className="absolute inset-0 z-0 pointer-events-none">
+      <spline-viewer
+        url="https://prod.spline.design/iB9cu5ew2h518nBb/scene.splinecode"
+        className="block w-full h-full"
+        style={{ width: "100%", height: "100%", display: "block" }}
+      />
     </div>
   )
 }

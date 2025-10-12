@@ -24,7 +24,7 @@ export function ScrollTerminal({
   const defaultLines = useMemo(
     () => [
       "const developer = {",
-      '  name: "Your Name",',
+      '  name: "Kanak Kadulkar",',
       '  role: "Full-Stack & AI Engineer",',
       '  interests: ["Computer Vision", "ML", "Product"],',
       "  strengths: {",
