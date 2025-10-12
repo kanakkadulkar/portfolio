@@ -24,7 +24,7 @@ export function ContactSection() {
             </a>
             <div>
               <a href="tel:+11234567890" className="text-purple-400 hover:text-purple-300">
-                +91 8530126999
+                +918530126999
               </a>
             </div>
           </div>
