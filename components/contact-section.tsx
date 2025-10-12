@@ -60,7 +60,7 @@ export function ContactSection() {
       </div>
 
       <div className="pt-6 border-t border-purple-500/30 text-center text-gray-400">
-        © {new Date().getFullYear()} Your Name. All rights reserved.
+        © {new Date().getFullYear()} Stoinstrom. All rights reserved.
       </div>
     </footer>
   )

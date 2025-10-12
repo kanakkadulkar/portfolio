@@ -14,29 +14,35 @@ declare global {
   }
 }
 
-export function SplineScene() {
+type SplineSceneProps = {
+  // Pass a full .splinecode URL. We’ll default to your previous scene if not provided.
+  url?: string
+  className?: string
+}
+
+export function SplineScene({ url, className }: SplineSceneProps) {
   useEffect(() => {
     import("@splinetool/runtime")
       .then(() => {
         console.log("[v0] Spline web component loaded")
-        const el = document.querySelector("spline-viewer") as HTMLElement | null
-        if (el) {
-          const rect = el.getBoundingClientRect()
-          console.log("[v0] Spline rect:", rect)
-        } else {
-          console.log("[v0] Spline element not found in DOM yet")
-        }
       })
       .catch((err) => {
         console.log("[v0] Failed to load @splinetool/runtime:", err)
       })
   }, [])
 
+  // If a share URL without .splinecode is provided, append it for compatibility.
+  const resolvedUrl =
+    url && !url.endsWith(".splinecode")
+      ? `${url.replace(/\/$/, "")}/scene.splinecode`
+      : (url ?? "https://prod.spline.design/iB9cu5ew2h518nBb/scene.splinecode")
+
   return (
-    <div aria-hidden="true" className="absolute inset-0 z-10 pointer-events-none">
+    // Inline container, controls size; no absolute positioning, no overlap.
+    <div className={`relative w-full h-[320px] sm:h-[420px] md:h-[520px] lg:h-[600px] ${className ?? ""}`}>
       <spline-viewer
-        url="https://prod.spline.design/iB9cu5ew2h518nBb/scene.splinecode"
-        className="block w-full h-full opacity-80"
+        url={resolvedUrl}
+        className="block w-full h-full"
         style={{ width: "100%", height: "100%", display: "block" }}
       />
     </div>

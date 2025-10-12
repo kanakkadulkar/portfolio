@@ -7,9 +7,8 @@ const categories: Category[] = [
   { title: "Languages", skills: ["Python", "JavaScript", "TypeScript", "SQL"] },
   { title: "Frontend", skills: ["React", "Tailwind CSS", "Streamlit", "HTML/CSS"] },
   { title: "Backend", skills: ["FastAPI", "Node.js", "MongoDB", "RESTful APIs"] },
-  { title: "AI/ML", skills: ["Computer Vision", "Google Vision API", "Groq API", "Gemini API"] },
-  { title: "Tools", skills: ["Git", "Docker", "VS Code", "Postman"] },
-]
+  { title: "AI/ML", skills: ["Computer Vision", "Google Vision API", "Groq API"] },
+  
 
 const skillLogos: Record<string, string> = {
   Python: "/images/tech/python.jpg",
@@ -27,8 +26,8 @@ const skillLogos: Record<string, string> = {
   "Computer Vision": "/images/tech/computer-vision.jpg",
   "Google Vision API": "/images/tech/google-vision-api.jpg",
   "Groq API": "/images/tech/groq.jpg",
-  "Gemini API": "/images/tech/gemini.jpg",
-  Git: "/images/tech/git.jpg",
+  "Gemini API": "/images/tech/gemini.png",
+  Git: "/images/git-logo.png",
   Docker: "/images/tech/docker.jpg",
 }
 

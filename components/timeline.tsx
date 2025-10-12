@@ -7,6 +7,13 @@ type Item = {
 }
 
 const items: Item[] = [
+{
+    year: "2022–2026",
+    title: "Bachelor of Computer Science",
+    place: "DJ Sanhvi college of engineering",
+    desc: "CGPA: 3.43",
+    logoSrc: "/dj.jpg",
+  },
   {
     year: "2024–2025",
     title: "AI Intern",
@@ -14,13 +21,7 @@ const items: Item[] = [
     desc: "Developed video analysis models.",
     logoSrc: "/gabify.png",
   },
-  {
-    year: "2022–2026",
-    title: "Bachelor of Computer Science",
-    place: "University",
-    desc: "CGPA: 3.43",
-    logoSrc: "/dj.jpg",
-  },
+  
   {
     year: "2025",
     title: "Rotaract",

@@ -30,7 +30,7 @@ export function ScrollTerminal({
       "  strengths: {",
       '    frontend: ["React", "Next.js", "Tailwind"],',
       '    backend: ["APIs", "Node", "FastAPI"],',
-      '    ai: ["Python", "OpenCV", "Groq", "Gemini"],',
+      '    ai: ["Machine Learning", "Deep Learning","LLM","CV", "NLP"],',
       "  },",
       '  values: ["accessibility", "performance", "clean UX"],',
       '  lookingFor: "Internships and impactful collaborations",',
