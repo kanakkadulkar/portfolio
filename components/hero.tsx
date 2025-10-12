@@ -7,7 +7,8 @@ export function Hero() {
       {/* Spline background layer */}
       <SplineScene />
 
-      <div className="max-w-7xl mx-auto px-4 w-full">
+      {/* Ensure hero content is above the Spline layer */}
+      <div className="relative z-20 max-w-7xl mx-auto px-4 w-full">
         <div className="text-center space-y-6">
           <h1 className="text-balance text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-extrabold tracking-tight">
             <span className="bg-clip-text text-transparent bg-gradient-to-br from-purple-500 to-purple-900">
@@ -31,14 +32,9 @@ export function Hero() {
               variant="outline"
               className="border-purple-400/40 text-purple-200 hover:text-white hover:bg-purple-700/25 transition-transform duration-300 hover:scale-105 bg-transparent"
             >
-              <a 
-  href="/KanakSept25.pdf" 
-  download="YourName_Resume.pdf"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Download Resume
-</a>
+              <a href="/KanakSept25.pdf" download="YourName_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                Download Resume
+              </a>
             </Button>
             {/* Neon green accent CTA */}
             <Button

@@ -12,21 +12,21 @@ const items: Item[] = [
     title: "AI Intern",
     place: "Gabify",
     desc: "Developed video analysis models.",
-    logoSrc: "/ai-startup-logo.png",
+    logoSrc: "/gabify.png",
   },
   {
     year: "2022–2026",
     title: "Bachelor of Computer Science",
     place: "University",
     desc: "CGPA: 3.43",
-    logoSrc: "/university-crest-logo.jpg",
+    logoSrc: "/dj.jpg",
   },
   {
     year: "2025",
     title: "Rotaract",
     place: "Board of director",
     desc: "committee",
-    logoSrc: "/placeholder.png",
+    logoSrc: "/rot.png",
   },
 ]
 
