@@ -8,7 +8,7 @@ const categories: Category[] = [
   { title: "Frontend", skills: ["React", "Tailwind CSS", "Streamlit", "HTML/CSS"] },
   { title: "Backend", skills: ["FastAPI", "Node.js", "MongoDB", "RESTful APIs"] },
   { title: "AI/ML", skills: ["Computer Vision", "Google Vision API", "Groq API"] },
-  
+  ]
 
 const skillLogos: Record<string, string> = {
   Python: "/images/tech/python.jpg",
